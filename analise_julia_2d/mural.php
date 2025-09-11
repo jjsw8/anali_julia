@@ -1,7 +1,7 @@
 <?php
 include "conexao.php";
 
-// Inserir novo pedido/recado
+
 if(isset($_POST['cadastra'])){
     $nome  = mysqli_real_escape_string($conexao, $_POST['nome']);
     $email = mysqli_real_escape_string($conexao, $_POST['email']);
@@ -13,6 +13,7 @@ if(isset($_POST['cadastra'])){
     exit;
 }
 ?>
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>

@@ -1,110 +1,149 @@
-* { font-family: Verdana; font-size: 96%; margin:0; padding:0;}
-label { display: block; margin-top: 10px; }
-label.error { float: none; color: red; margin: 0 .5em 0 0; vertical-align: top; font-size: 10px }
-p { clear: both; }
-.submit { margin-top: 1em; }
-em { font-weight: bold; padding-right: 1em; vertical-align: top; }
-body{
-	background:url(images/bg.png) repeat;
+/* Reset básico */
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, sans-serif;
+    font-size: 95%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-#main{
-	width:500px;
-	margin:auto;
+ 
+body {
+    background: url("https://i.pinimg.com/736x/33/bd/e6/33bde670ace3314d15d10debfd466005.jpg") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
 }
 
-#geral{
-	width:500px;
-	background:#FFFFFF;
-	float:left;
+/* Estrutura */
+#main {
+    width: 600px;
+    margin: auto;
 }
 
-#header{
-	width:500px;
-	height:81px;
-	background:url(images/header.jpg);
-	float:left;
+#geral {
+    width: 100%;
+    background: rgba(233, 193, 147, 0.8);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
 }
 
-.recados {
-	float: left;
-	width: 480px;
-	margin-bottom: 10px;
-	border-bottom-width: 1px;
-	border-bottom-style: solid;
-	border-bottom-color: #0066FF;
-	background-color: #EAF9FF;
-	padding: 10px;
-	list-style-type: none;
+/* Header */
+#header {
+    width: 100%;
+    height: 100px;
+    background: url(images/header.jpg) no-repeat center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
 }
 
 #header h1 {
-	font-family: "Trebuchet MS", Tahoma, Verdana, "Agency FB", Arial;
-	font-size: 18px;
-	font-style: normal;
-	font-weight: bold;
-	color: #990000;
-	margin-top: 20px;
-	margin-left: 5px;
+    font-family: 'Lobster', cursive;
+    font-size: 26px;
+    font-weight: normal;
+    color: #020000;
+    background: rgba(230, 192, 148, 0.8);
+    padding: 6px 12px;
+    border-radius: 6px;
 }
-#header p {
-	font-size: 13px;
-	font-style: normal;
-	color: #999999;
-	margin-left: 5px;
-}
-#header a {
-	font-weight: bold;
-	color: #333333;
-}
+
+/* Formulário */
 #formulario_mural {
-	text-align: center;
-	float: left;
-	width: 480px;
-	margin-bottom: 10px;
-	background:#F5F5F5;
-	padding:10px;
+    text-align: left;
+    width: 100%;
+    padding: 20px;
+    background: #d8b995;
 }
-#mural input{
-	width: 150px;
-	padding-top: 7px;
-	padding-bottom: 7px;
-	margin-top: 3px;
-	border: 1px solid #666666;
+
+#formulario_mural label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #444;
 }
+
+#mural input, 
 #mural textarea {
-	padding: 5px;
-	height: 90px;
-	width: 140px;
-	border: 1px solid #666666;
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    transition: 0.2s;
+    font-size: 14px;
 }
+
+#mural input:focus, 
+#mural textarea:focus {
+    border-color: #d69824;
+    outline: none;
+    box-shadow: 0 0 5px rgba(211, 142, 38, 0.3);
+}
+
+#mural textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Botão */
 .btn {
-	padding: 7px;
-	width: 100px;
-	border: 1px solid #333333;
-	cursor:pointer;
+    margin-top: 15px;
+    padding: 10px;
+    width: 180px;
+    border: none;
+    border-radius: 5px;
+    background: #daa14b;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
 }
 
-.btn:hover{
-	background:#333333;
-	color:#999999;
+.btn:hover {
+    background: #bd5b00bd;
 }
 
-#footer{
-	width:500px;
-	height:30px;
-	float:left;
-	display:block;
-	background:#000000;
-	line-height:30px;
+/* Lista de recados */
+.recados {
+    width: calc(100% - 40px);
+    margin: 15px auto;
+    border-left: 5px solid #0066FF;
+    background-color: #EAF9FF;
+    padding: 12px 15px;
+    list-style-type: none;
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
 }
 
-#footer p{
-	color:#666666;
-	padding-left:10px;
+.recados li {
+    margin-bottom: 5px;
+    color: #333;
 }
 
-#footer a{
-	color:#CCCCCC;
-	text-decoration:none;
+.recados strong {
+    color: #0066FF;
+}
+
+/* Footer */
+#footer {
+    width: 100%;
+    height: 40px;
+    background: #000;
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+}
+
+#footer p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+#footer a {
+    color: #ccc;
+    text-decoration: none;
 }

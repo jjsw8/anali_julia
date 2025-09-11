@@ -1,18 +1,14 @@
 <?php
-
-//configuração do banco 
-$host = "localhost"; 
+$host    = "localhost";
 $usuario = "root";
-$senha = "";
-$banco = "banco de dados";
+$senha   = "";
+$banco   = "mural";
 
-//conexão MySQL
-$conexao = mysql_connect ($host, $usuario, $senha, $banco);
+$conexao = mysqli_connect($host, $usuario, $senha, $banco);
 
 if (!$conexao) {
-    die ("Erro a conectar :" . mysqli_connect_error())
+    die("Erro na conexão com o banco: " . mysqli_connect_error());
 }
 
-//SENSITIVE CASE suportar acentos e Ç
 mysqli_set_charset($conexao, "utf8");
 ?>
